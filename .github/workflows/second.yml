@@ -1,9 +1,11 @@
 name: second workflow
+
 on: push
+
 jobs:
   second-try:
-   runs-on: ubuntu-latest
-   steps:
-     - name: "display"
-       run: "show display"
-       
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "display"
+        run: echo "Hello! My second GitHub Actions workflow"
